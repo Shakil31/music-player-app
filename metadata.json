@@ -1,0 +1,6 @@
+{
+  "name": "Music Player",
+  "description": "A fully-featured, elegant local music player for Android with playcontrols, favorites, custom playlists, and background playback simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
